@@ -9,7 +9,7 @@ services:
       POSTGRES_PASSWORD: peak_password
       POSTGRES_DB: peak_db
     ports:
-      - "5432:5432"
+      - "5470:5432"
     volumes:
       # Verilerin kaybolmaması için Docker volume'u
       - pg_data:/var/lib/postgresql/data
